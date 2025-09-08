@@ -1,4 +1,3 @@
-```markdown
 # From Dirty to Clean: Data Preprocessing — IEEE Jordan Modelthon
 
 ![Event Poster](AI-modelthon.jpg)
